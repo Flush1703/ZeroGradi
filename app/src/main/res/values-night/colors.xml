@@ -1,0 +1,60 @@
+<resources>
+    <!-- Dark mode – Verde professionale -->
+    <color name="md_theme_primary">#A5D6A7</color>
+    <color name="md_theme_onPrimary">#003314</color>
+    <color name="md_theme_primaryContainer">#1B5E20</color>
+    <color name="md_theme_onPrimaryContainer">#C8E6C9</color>
+    <color name="md_theme_secondary">#AED581</color>
+    <color name="md_theme_onSecondary">#1B5E20</color>
+    <color name="md_theme_secondaryContainer">#33691E</color>
+    <color name="md_theme_onSecondaryContainer">#DCEDC8</color>
+    <color name="md_theme_tertiary">#80CBC4</color>
+    <color name="md_theme_onTertiary">#00352E</color>
+    <color name="md_theme_tertiaryContainer">#004D43</color>
+    <color name="md_theme_onTertiaryContainer">#B2DFDB</color>
+    <color name="md_theme_error">#FFB4AB</color>
+    <color name="md_theme_onError">#690005</color>
+    <color name="md_theme_errorContainer">#93000A</color>
+    <color name="md_theme_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_background">#1A1C1E</color>
+    <color name="md_theme_onBackground">#E2E2E6</color>
+    <color name="md_theme_surface">#1A1C1E</color>
+    <color name="md_theme_onSurface">#E2E2E6</color>
+    <color name="md_theme_surfaceVariant">#42474E</color>
+    <color name="md_theme_onSurfaceVariant">#C2C7CF</color>
+    <color name="md_theme_outline">#8C9099</color>
+    <color name="md_theme_outlineVariant">#42474E</color>
+    <color name="md_theme_scrim">#000000</color>
+    <color name="md_theme_inverseSurface">#E2E2E6</color>
+    <color name="md_theme_inverseOnSurface">#2F3033</color>
+    <color name="md_theme_inversePrimary">#2E7D32</color>
+    <color name="md_theme_primaryFixed">#BBDEFB</color>
+    <color name="md_theme_onPrimaryFixed">#001C38</color>
+    <color name="md_theme_primaryFixedDim">#90CAF9</color>
+    <color name="md_theme_onPrimaryFixedVariant">#0D47A1</color>
+    <color name="md_theme_secondaryFixed">#E1F5FE</color>
+    <color name="md_theme_onSecondaryFixed">#001F33</color>
+    <color name="md_theme_secondaryFixedDim">#81D4FA</color>
+    <color name="md_theme_onSecondaryFixedVariant">#014770</color>
+    <color name="md_theme_tertiaryFixed">#B2DFDB</color>
+    <color name="md_theme_onTertiaryFixed">#001F1B</color>
+    <color name="md_theme_tertiaryFixedDim">#80CBC4</color>
+    <color name="md_theme_onTertiaryFixedVariant">#004D43</color>
+    <color name="md_theme_surfaceDim">#1A1C1E</color>
+    <color name="md_theme_surfaceBright">#383A3C</color>
+    <color name="md_theme_surfaceContainerLowest">#0F1113</color>
+    <color name="md_theme_surfaceContainerLow">#22242A</color>
+    <color name="md_theme_surfaceContainer">#262A2E</color>
+    <color name="md_theme_surfaceContainerHigh">#313439</color>
+    <color name="md_theme_surfaceContainerHighest">#3C3F44</color>
+
+    <!-- App-specific dark colors -->
+    <color name="color_success">#81C784</color>
+    <color name="color_success_container">#1B5E20</color>
+    <color name="color_warning">#FFB74D</color>
+    <color name="color_warning_container">#4E2600</color>
+    <color name="chip_background">#0D47A1</color>
+    <color name="chip_text">#90CAF9</color>
+    <color name="divider">#42474E</color>
+    <color name="text_hint">#8C9099</color>
+</resources>

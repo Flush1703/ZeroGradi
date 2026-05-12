@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+        ZeroGradi – Pinguino cartoon con cappello in mano
+        Pinguino centrato leggermente a sinistra (cx≈46),
+        cappello a cilindro tenuto dall'ala destra (destra del canvas).
+        Canvas safe zone: ~21-87 su entrambi gli assi.
+    -->
+
+    <!-- ═══════════ CORPO ═══════════ -->
+    <!-- Corpo principale nero (ellisse verticale cx=47 cy=65 rx=15 ry=22) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M47,43 A15,22 0 1 0 47,87 A15,22 0 1 0 47,43 Z"/>
+
+    <!-- Pancia bianca (ellisse cx=47 cy=68 rx=9 ry=16) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,52 A9,16 0 1 0 47,84 A9,16 0 1 0 47,52 Z"/>
+
+    <!-- ═══════════ TESTA ═══════════ -->
+    <!-- Testa nera (cerchio cx=46 cy=31 r=14) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M46,17 A14,14 0 1 0 46,45 A14,14 0 1 0 46,17 Z"/>
+
+    <!-- Zona faccia bianca (ellisse cx=46 cy=33 rx=8 ry=9) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,24 A8,9 0 1 0 46,42 A8,9 0 1 0 46,24 Z"/>
+
+    <!-- ═══════════ OCCHI ═══════════ -->
+    <!-- Occhio sinistro nero (cx=41 cy=29 r=2.8) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M41,26.2 A2.8,2.8 0 1 0 41,31.8 A2.8,2.8 0 1 0 41,26.2 Z"/>
+    <!-- Occhio destro nero (cx=51 cy=29 r=2.8) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M51,26.2 A2.8,2.8 0 1 0 51,31.8 A2.8,2.8 0 1 0 51,26.2 Z"/>
+    <!-- Lucentezza occhio sinistro -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,27 A1.1,1.1 0 1 0 42,29.2 A1.1,1.1 0 1 0 42,27 Z"/>
+    <!-- Lucentezza occhio destro -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,27 A1.1,1.1 0 1 0 52,29.2 A1.1,1.1 0 1 0 52,27 Z"/>
+
+    <!-- ═══════════ BECCO ═══════════ -->
+    <!-- Becco arancione (triangolo verso il basso) -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M43,38 L49,38 L46,43.5 Z"/>
+
+    <!-- ═══════════ ALI ═══════════ -->
+    <!-- Ala sinistra nera -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M32,55 C22,52 20,64 28,72 L35,66 C29,63 30,57 32,55 Z"/>
+    <!-- Ala destra (estesa a destra per reggere il cappello) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M62,55 C71,50 80,55 83,63 L77,66 C76,60 70,56 62,55 Z"/>
+
+    <!-- ═══════════ PIEDI ═══════════ -->
+    <!-- Piede sinistro arancione -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M40,86 L44,86 L42,93 L37,93 Z"/>
+    <!-- Piede destro arancione -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M50,86 L54,86 L57,93 L52,93 Z"/>
+
+    <!-- ═══════════ CAPPELLO A CILINDRO ═══════════ -->
+    <!-- Corona del cappello (rettangolo arrotondato scuro) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M71,49 Q72,46 79.5,46 Q87,46 88,49 L88,66 L71,66 Z"/>
+    <!-- Tesa del cappello (rettangolo più largo) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M68,66 L91,66 L91,70 L68,70 Z"/>
+    <!-- Fascia verde sul cappello -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M71,61 L88,61 L88,65 L71,65 Z"/>
+    <!-- Bordo superiore cappello (highlight sottile) -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M71,49 L88,49 L88,52 L71,52 Z"/>
+
+</vector>

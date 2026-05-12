@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZeroGradi</string>
+
+    <!-- Bottom Navigation -->
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_grossisti">Grossisti</string>
+    <string name="title_interventi">Interventi</string>
+    <string name="title_impostazioni">Impostazioni</string>
+
+    <!-- Activity labels -->
+    <string name="label_grossista">Grossista</string>
+    <string name="label_intervento">Intervento</string>
+    <string name="label_firma">Firma Cliente</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_grossisti">Grossisti</string>
+    <string name="dashboard_interventi">Interventi</string>
+    <string name="dashboard_da_completare">Da completare</string>
+    <string name="dashboard_ultimi_interventi">Ultimi interventi</string>
+    <string name="dashboard_no_interventi">Nessun intervento registrato.\nCrea il primo intervento!</string>
+
+    <!-- Grossisti -->
+    <string name="grossista_nuovo">Nuovo Grossista</string>
+    <string name="grossista_modifica">Modifica Grossista</string>
+    <string name="grossista_lista_vuota">Nessun grossista.\nPremi + per aggiungere il primo!</string>
+    <string name="grossista_cerca">Cerca grossista…</string>
+    <string name="grossista_eliminato">Grossista eliminato</string>
+    <string name="grossista_salvato">Grossista salvato!</string>
+    <string name="grossista_aggiornato">Grossista aggiornato!</string>
+    <string name="grossista_elimina_titolo">Elimina Grossista</string>
+    <string name="grossista_elimina_msg">Eliminando questo grossista verranno eliminati anche tutti i suoi interventi. Continuare?</string>
+
+    <!-- Campi Grossista -->
+    <string name="hint_nome_attivita">Nome attività *</string>
+    <string name="hint_ragione_sociale">Ragione sociale</string>
+    <string name="hint_indirizzo">Indirizzo</string>
+    <string name="hint_citta">Città</string>
+    <string name="hint_cap">CAP</string>
+    <string name="hint_provincia">Prov.</string>
+    <string name="hint_telefono">Telefono</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_referente">Referente</string>
+    <string name="hint_note">Note</string>
+
+    <!-- Interventi -->
+    <string name="intervento_nuovo">Nuovo Intervento</string>
+    <string name="intervento_modifica">Modifica Intervento</string>
+    <string name="intervento_lista_vuota">Nessun intervento.\nPremi + per aggiungere il primo!</string>
+    <string name="intervento_cerca">Cerca intervento…</string>
+    <string name="intervento_eliminato">Intervento eliminato</string>
+    <string name="intervento_salvato">Intervento salvato!</string>
+    <string name="intervento_aggiornato">Intervento aggiornato!</string>
+    <string name="intervento_elimina_titolo">Elimina Intervento</string>
+    <string name="intervento_elimina_msg">Eliminare questo intervento e tutti i suoi materiali?</string>
+    <string name="intervento_salva_prima">Salva prima l\'intervento per eseguire questa azione</string>
+
+    <!-- Campi Intervento -->
+    <string name="hint_data">Data</string>
+    <string name="hint_ora">Ora</string>
+    <string name="hint_tecnico">Tecnico</string>
+    <string name="hint_descrizione">Descrizione intervento *</string>
+    <string name="hint_problema">Problema riscontrato</string>
+    <string name="hint_soluzione">Soluzione applicata</string>
+    <string name="hint_note_finali">Note finali</string>
+    <string name="stato_completato">Completato</string>
+    <string name="stato_da_completare">Da completare</string>
+
+    <!-- Materiali -->
+    <string name="materiali_utilizzati">Materiali utilizzati</string>
+    <string name="materiali_vuoti">Nessun materiale aggiunto</string>
+    <string name="aggiungi_materiale">Aggiungi materiale</string>
+    <string name="hint_quantita">Quantità</string>
+    <string name="hint_misura">Misura</string>
+    <string name="materiale_aggiunto">aggiunto</string>
+    <string name="materiale_rimosso">Materiale rimosso</string>
+    <string name="materiale_elimina_titolo">Rimuovi materiale</string>
+    <string name="gestisci_materiali">Gestisci materiali</string>
+
+    <!-- Firma -->
+    <string name="firma_assente">Nessuna firma</string>
+    <string name="firma_presente">Firma presente ✓</string>
+    <string name="firma_cancellata">Firma cancellata</string>
+    <string name="firma_salvata">Firma cliente salvata</string>
+    <string name="firma_disegna_prima">Disegna prima la firma</string>
+    <string name="firma_istruzioni">Fai firmare il cliente con il dito</string>
+    <string name="btn_cancella_firma">Cancella</string>
+    <string name="btn_salva_firma">Salva Firma</string>
+
+    <!-- PDF -->
+    <string name="genera_pdf">Genera PDF</string>
+    <string name="riepilogo_mensile">Riepilogo mensile</string>
+    <string name="pdf_generato">PDF Generato</string>
+    <string name="pdf_apri">Apri</string>
+    <string name="pdf_condividi">Condividi</string>
+    <string name="pdf_nessuna_app">Nessuna app per aprire PDF</string>
+
+    <!-- Impostazioni -->
+    <string name="impostazioni_backup">Backup e Ripristino</string>
+    <string name="backup_manuale">Backup Manuale</string>
+    <string name="ripristina_backup">Ripristina Backup</string>
+    <string name="backup_titolo">Ripristina Backup</string>
+    <string name="backup_msg">Ripristinando il backup, i dati attuali verranno sovrascritti.\nL\'app verrà riavviata.\n\nContinuare?</string>
+    <string name="nessun_backup">Nessun backup disponibile</string>
+    <string name="info_app">Info App</string>
+    <string name="versione_app">Versione 1.0</string>
+
+    <!-- Azioni comuni -->
+    <string name="azione_salva">Salva</string>
+    <string name="azione_elimina">Elimina</string>
+    <string name="azione_annulla">Annulla</string>
+    <string name="azione_aggiungi">Aggiungi</string>
+    <string name="azione_modifica">Modifica</string>
+    <string name="campo_obbligatorio">Campo obbligatorio</string>
+    <string name="errore_generico">Si è verificato un errore</string>
+    <string name="errore_storage">Errore accesso storage. Controlla i permessi.</string>
+    <string name="caricamento">Caricamento…</string>
+    <string name="ref_prefix">Ref: </string>
+</resources>
